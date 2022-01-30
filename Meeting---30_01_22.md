@@ -19,3 +19,9 @@
 - Decide the project name: let’s not do this for now
 - Decided to set up a meeting with TA between 2-5PM during the week
 - Hold on finalizing the project name until we talk with TA
+
+- Discussion on commit standards
+  - Every feature/ticket should have it's own feature branch formatted as ```feature/tickname```
+  - Upon completion the features should be merged with a dev branch with at least 1 approval on PR
+  - Test dev branch, if everything works push(PR) to main
+  - The main branch should have automatic deployment CI/CD
