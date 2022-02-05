@@ -1,0 +1,7 @@
+- As a player I should be able to view my cards.
+- My cards should be automatically hidden from other players.
+- As a player I want to the deck to be shuffled automatically.
+- As a player I want the cards distributed among players.
+- As a player I should be able to place cards on a central table.
+- I want to be able to play with other players.
+- As a player I want to able to see how many cards other players possess at any point in the game.
