@@ -84,3 +84,7 @@
 **MongoDB:** 
 
 * The above technologies are easily integrated with MongoDB. So, this will be our first choice too.
+
+
+# Architecture/Block Diagram
+![Block Diagram](https://drive.google.com/file/d/1Ml7A1PXRIzKS2Cb74kNsTxDtTQQDYWcX/view?usp=sharing)
