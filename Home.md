@@ -4,3 +4,53 @@ Code commit standards:
   - Test dev branch, if everything works push(PR) to main
   - The main branch should have automatic deployment CI/CD
 
+
+# Meetings
+## Meeting 1
+| Date | Duration |
+| --- | --- |
+|30 January 2022 | 1.5 hours|
+
+- Create user stories up to 3 to be discussed in the meeting with TA
+
+- Idea discussion:
+  - Bookmark manager
+  - AirBnB for Cars
+  - E-Comm platform
+  - E-comm platform with specialty items(shoes)
+  - Travel destination Guide for Children
+  - Digital Card Deck(playing cards)
+  - Wordle(game) implementation with slightly different features
+- Mostly preferring to select Digital card deck but let’s keep e-comm as back-up idea. 
+- User story discussion rough draft:
+  1. The game should automatically shuffle the deck for me
+  2. The game should be able to randomly distribute the card 
+  3. I should be able to see who won and how many cards the player have in possession at any point in game
+  4. I should be able to create and join multiplayer lobbies 
+
+- Decide the project name: let’s not do this for now
+- Decided to set up a meeting with TA between 2-5PM during the week
+- Hold on finalizing the project name until we talk with TA
+- Discussion on commit standards
+- Next Steps:
+  - Schedule a meeting after TA meeting to create tasks, decide on technologies to use.
+  - Assign tasks and get started.
+
+## Meeting 2 - TA session
+| Date | Duration |
+| --- | --- |
+|02 February 2022 | 0.5 hours|
+- user stories provided by the TA:
+  1. As a user I would like to pause the game and resume in another place. For example, leave the game and come back to keep going.
+- Discuss if the ideas are core features or user stories.
+- How detailed do we have to be in the block diagram. More details still needed.
+- Added TA to repo.
+
+## Meeting 3
+| Date | Duration |
+| --- | --- |
+|05 February 2022 | 1 hours|
+- Started with finalizing team/project name.
+- Decided to use Vue.js.
+- Created the user stories for Sprint 1.
+- Worked on proposal.
