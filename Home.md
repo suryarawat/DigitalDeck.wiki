@@ -4,5 +4,3 @@ Code commit standards:
   - Test dev branch, if everything works push(PR) to main
   - The main branch should have automatic deployment CI/CD
 
-- Meetings:
-  - [Meeting 1](https://github.com/suryarawat/DigitalDeck/wiki/Meeting---30_01_22)
