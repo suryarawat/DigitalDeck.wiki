@@ -1,3 +1,12 @@
+# Architecture/Block Diagram
+![Block Diagram](https://github.com/suryarawat/DigitalDeck/blob/feature/documentation/Architecture.svg)
+
+<br/>
+
+***
+
+<br/>
+
 # Meetings
 ## Meeting 1
 | Date | Duration |
@@ -85,6 +94,3 @@
 
 * The above technologies are easily integrated with MongoDB. So, this will be our first choice too.
 
-
-# Architecture/Block Diagram
-![Block Diagram](https://github.com/suryarawat/DigitalDeck/blob/feature/documentation/Architecture.svg)
