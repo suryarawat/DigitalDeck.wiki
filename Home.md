@@ -48,6 +48,8 @@
 - Created the user stories for Sprint 1.
 - Worked on proposal.
 
+***
+
 # Standards
 
 ## Code commit standards
