@@ -87,4 +87,4 @@
 
 
 # Architecture/Block Diagram
-![Block Diagram](https://drive.google.com/file/d/1Ml7A1PXRIzKS2Cb74kNsTxDtTQQDYWcX/view?usp=sharing)
+![Block Diagram](https://github.com/suryarawat/DigitalDeck/blob/feature/documentation/Architecture.svg)
