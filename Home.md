@@ -1,4 +1,6 @@
-# Meetings
+<details>
+<summary> Meetings </summary>
+
 ## Meeting 1
 | Date | Duration |
 | --- | --- |
@@ -47,6 +49,7 @@
 - Decided to use Vue.js.
 - Created the user stories for Sprint 1.
 - Worked on proposal.
+</details>
 
 <br/>
 
