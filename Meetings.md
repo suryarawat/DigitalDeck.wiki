@@ -27,3 +27,22 @@
 - Next Steps:
   - Schedule a meeting after TA meeting to create tasks, decide on technologies to use.
   - Assign tasks and get started.
+
+## Meeting 2 - TA session
+| Date | Duration |
+| --- | --- |
+|02 February 2022 | 0.5 hours|
+- user stories provided by the TA:
+  1. As a user I would like to pause the game and resume in another place. For example, leave the game and come back to keep going.
+- Discuss if the ideas are core features or user stories.
+- How detailed do we have to be in the block diagram. More details still needed.
+- Added TA to repo.
+
+## Meeting 3
+| Date | Duration |
+| --- | --- |
+|05 February 2022 | 1 hours|
+- Started with finalizing team/project name.
+- Decided to use Vue.js.
+- Created the user stories for Sprint 1.
+- Worked on proposal.
