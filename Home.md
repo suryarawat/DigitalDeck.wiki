@@ -1,5 +1,5 @@
 <details>
-<summary> Meetings </summary>
+<summary><h1> Meetings </h1></summary>
 
 ## Meeting 1
 | Date | Duration |
