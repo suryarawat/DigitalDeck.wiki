@@ -48,7 +48,11 @@
 - Created the user stories for Sprint 1.
 - Worked on proposal.
 
+<br/>
+
 ***
+
+<br/>
 
 # Standards
 
@@ -58,7 +62,11 @@
   - Test dev branch, if everything works push(PR) to main
   - The main branch should have automatic deployment CI/CD
 
+<br/>
+
 ***
+
+<br/>
 
 # Technologies
 **Vue.js:**
