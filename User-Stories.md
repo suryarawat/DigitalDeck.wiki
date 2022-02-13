@@ -5,3 +5,4 @@
 - As a player I should be able to place cards on a central table.
 - I want to be able to play with other players.
 - As a player I want to able to see how many cards other players possess at any point in the game.
+- As a player I want the application to set the rules for the game so that I don't have to keep track of the game rules.
