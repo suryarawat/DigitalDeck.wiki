@@ -57,6 +57,15 @@
 - Created the user stories for Sprint 1.
 - Worked on proposal.
 
+
+## Meeting 4
+| Date | Duration |
+| --- | --- |
+|18 February 2022 | 1 hours|
+- Vue js installation party.
+- Added a template UI to github.
+- Issue prioritization discussion.
+
 <br/>
 
 ***
