@@ -61,10 +61,11 @@
 ## Meeting 4
 | Date | Duration |
 | --- | --- |
-|18 February 2022 | 1 hours|
+|18 February 2022 | 1.5 hours|
 - Vue js installation party.
-- Added a template UI to github.
+- Added a template UI to repo.
 - Issue prioritization discussion.
+- Next meeting scheduled for Nodejs and MongoDB installation party.
 
 <br/>
 
