@@ -67,21 +67,21 @@
 - Issue prioritization discussion.
 - Next meeting scheduled for Nodejs and MongoDB installation party.
 
-## Meeting 4
-| Date | Duration |
-| --- | --- |
-|18 February 2022 | 1.5 hours|
-- Vue js installation party.
-- Added a template UI to repo.
-- Issue prioritization discussion.
-- Next meeting scheduled for Nodejs and MongoDB installation party.
-
 
 ## Meeting 5
 | Date | Duration |
 | --- | --- |
 |19 February 2022 | 1 hours|
 - Created basic backend for the project.
+
+
+## Meeting 6
+| Date | Duration |
+| --- | --- |
+|29 February 2022 | .5 hours|
+- Discussed the progress on issues.
+- Decided on when to finish remaining issues so that we have time to do CI/CD.
+- Assigned admin tasks like updating architecture diagram, Jenkins.
 
 <br/>
 
