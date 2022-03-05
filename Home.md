@@ -1,5 +1,6 @@
 # Architecture/Block Diagram
 ![Block Diagram](https://github.com/suryarawat/DigitalDeck/blob/feature/documentation/Architecture.svg)
+## Class Diagram
 ![Class Diagram](https://github.com/suryarawat/DigitalDeck/blob/feature/documentation/class%20diagram.jpg)
 <br/>
 
