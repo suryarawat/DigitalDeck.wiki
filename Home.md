@@ -91,7 +91,7 @@
 <br/>
 
 # Test Plan for Digital Deck
-[Testing plan for Digital Deck](https://docs.google.com/document/d/1gn1RSuIi9rvI_rYqd09ncLMFHYQhox0N/edit?usp=sharing&ouid=108605978937246848596&rtpof=true&sd=true)
+[**Testing plan for Digital Deck**](https://docs.google.com/document/d/1gn1RSuIi9rvI_rYqd09ncLMFHYQhox0N/edit?usp=sharing&ouid=108605978937246848596&rtpof=true&sd=true)
 
 <br/>
 
