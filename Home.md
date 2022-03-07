@@ -91,7 +91,7 @@
 <br/>
 
 # Test Plan
-[**Testing plan document**](https://docs.google.com/document/d/1gn1RSuIi9rvI_rYqd09ncLMFHYQhox0N/edit?usp=sharing&ouid=108605978937246848596&rtpof=true&sd=true). The document covers the following sections:
+[**Testing plan document**](https://docs.google.com/document/d/1gn1RSuIi9rvI_rYqd09ncLMFHYQhox0N/edit?usp=sharing&ouid=108605978937246848596&rtpof=true&sd=true) . The document covers the following sections:
   - Change Log
   - Scope
   - Roles & Responsibilities 
