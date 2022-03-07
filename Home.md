@@ -81,13 +81,14 @@
 | --- | --- |
 |29 February 2022 | .5 hours|
 - Discussed the progress on issues.
-- Decided on when to finish remaining issues so that we have time to do CI/CD.
+- Decided on when to finish the remaining issues so that we have time to do CI/CD.
 - Assigned admin tasks like updating architecture diagram, Jenkins.
 <br/>
 
 ***
 
 <br/>
+
 # Test Plan for Digital Deck
 [**Testing plan for Digital Deck**](https://docs.google.com/document/d/1gn1RSuIi9rvI_rYqd09ncLMFHYQhox0N/edit?usp=sharing&ouid=108605978937246848596&rtpof=true&sd=true)
 <br/>
@@ -95,6 +96,7 @@
 ***
 
 <br/>
+
 # Standards
 
 ## Code commit standards
