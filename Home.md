@@ -84,6 +84,24 @@
 - Decided on when to finish the remaining issues so that we have time to do CI/CD.
 - Assigned admin tasks like updating architecture diagram, Jenkins.
 
+
+## Meeting 7
+| Date | Duration |
+| --- | --- |
+|12 March 2022 | 1.5 hours|
+- Discussed issues for sprint 3
+- Discussed the requirements for sprint 3 such as testing, features etc.
+- Decided on what socket library to use from socekt.io and colyseus(github opensource).
+
+
+## Meeting 8
+| Date | Duration |
+| --- | --- |
+|13 March 2022 | 1 hours|
+- Created and assigned issues to each team member.
+- Socket.io installation and basic implementation go through session.
+
+
 <br/>
 
 ***
