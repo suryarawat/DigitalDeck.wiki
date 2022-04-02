@@ -102,6 +102,14 @@
 - Socket.io installation and basic implementation go through session.
 
 
+## Meeting 9
+| Date | Duration |
+| --- | --- |
+|02 April 2022 | 0.5 hours|
+- Status updates on issues
+- Discussed the plan for the final sprint submission.
+
+
 <br/>
 
 ***
