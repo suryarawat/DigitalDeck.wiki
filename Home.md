@@ -134,7 +134,7 @@
 
 # Standards
 
-## Code commit standards
+## Code & commit standards
   - Every feature/ticket should have it's own feature branch formatted as ```DD-#issue-num-ticketname```
   - Upon completion the features should be merged with a dev branch with at least 1 approval on PR
   - Test dev branch, if everything works push(PR) to main
